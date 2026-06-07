@@ -1,0 +1,15 @@
+# 下载文件
+downloads/
+
+# 本地配置
+config.json
+
+# yt-dlp 二进制（体积大，建议自行下载）
+bin/yt-dlp.exe
+bin/yt-dlp
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+*code*
